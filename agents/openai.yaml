@@ -1,6 +1,6 @@
 interface:
   display_name: "/xxd-panel-052"
-  short_description: "纸艺微缩岛：把照片变成一条悬浮风景线上的手工纸艺微缩世界，素雅安静"
+  short_description: "带影厚纸片·层叠纸雕·立体相框：把照片变成一条悬浮风景线上的手工纸艺微缩世界，素雅安静"
   default_prompt: "Use $xxd-panel-052 to turn my photo into Paper Miniature Island artwork."
 
 policy:

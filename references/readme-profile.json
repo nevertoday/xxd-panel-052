@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 052｜Paper Miniature Island: turns the photo into a small handcrafted world of paper, card, soft clay and thin wood that floats along one narrow horizontal landscape line — the main subject largest, with a few related trees, paths, water, lamps, vehicles, figures or birds kept smaller and quieter, layered for depth. Paper fibres, folds, cut edges and small handmade flaws catch soft, diffused macro-style light on a soft white background with wide whitespace, in muted pale blues and sky blue with ivory, cream, sage and a hint of greyed pink. A short title in small, slightly handwritten lettering sits under the strip or curves along it. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-052 or asks for a floating paper diorama, cut-paper miniature world or handmade landscape strip from a photo.",
-  "short_description": "纸艺微缩岛：把照片变成一条悬浮风景线上的手工纸艺微缩世界，素雅安静",
+  "short_description": "带影厚纸片·层叠纸雕·立体相框：把照片变成一条悬浮风景线上的手工纸艺微缩世界，素雅安静",
   "zh-CN": {
-    "name": "纸艺微缩岛",
+    "name": "带影厚纸片·层叠纸雕·立体相框",
+    "old_name": "纸艺微缩岛",
+    "open": "美工刀划过厚卡纸，沙沙裁出带毛边的轮廓。一层叠一层立起来，柔光底下连切口都带着浅影子。",
+    "points": [
+      {
+        "title": "粉纱折硬才压得住哑铃",
+        "text": "穿芭蕾裙的蓝玩偶那张，原照片粉纱薄而透，配着上头举的黑哑铃显得有点飘。下半张把薄纱折成一排厚卡纸硬褶，裙摆变沉，刚好压住举哑铃的分量，玩偶看着稳当多了。",
+        "sample": "sample-04.jpg"
+      },
+      {
+        "title": "换掉双手，这杯还是它",
+        "text": "端冷饮杯那张，右边去掉黑袖和双手，纸基座上添出路灯、白猫和小黑板。但杯顶白奶油、金属碟上的勺子和木椅小卡都没挪位，周边全变成微缩街景，还是一眼认得出原本那杯饮品。",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "「手作误差」管的是手工那点不齐，边缘别裁得太整；纸张纤维、切口毛边和层叠厚度也要露出来。落笔时把这些细节跟柔和漫射光一起写进去，画面就带着真纸艺的手感。",
+    "trick_prompt": "手工微缩纸艺场景，主体用多层厚卡纸拼叠，露出纸张纤维、切口毛边与细小手作误差，立在狭长悬浮纸基座上，柔和漫射光配投影，浅白底。",
+    "when": "桌上的冷饮甜品、搞怪的小玩偶、刚做好的美甲特写，或者家里正犯傻的小猫小狗。",
     "tagline": "让照片里的世界变成手工纸艺微缩场景，轻轻悬浮在一条风景线上。",
     "look": "照片被缩成一条横向、狭长、悬浮的微缩风景线：主体用纸张、卡纸、软陶和薄木片手工做成，体量最大；旁边几棵树、一段路、一片水、一盏灯或几个小人更小更轻，前后层叠出纵深。纸纤维、折边、切口和细小的手作误差在柔和漫射光下清晰可见，有微距摄影般的亲近感。背景柔和白色、大片留白，颜色素雅：浅粉蓝、雾蓝、天空蓝，配象牙白、奶油白、鼠尾草绿和一点灰粉。一个简短标题用小而略带手写感的字放在风景线下方，也可以沿基座轻轻弯曲。",
     "traits": ["素雅剪纸", "微缩世界", "横向风景线", "悬浮", "手工"],
