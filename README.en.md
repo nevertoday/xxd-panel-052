@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 052｜Paper Miniature Island
+# XXD Panel 052｜Shadowed Cardstock · Layered Paper-Craft · Shadowbox Frame
 
 **Turns the world in your photo into a handmade paper miniature floating gently along one landscape line.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+A craft knife slices through thick cardstock with a soft scratch, cutting out shapes with slightly rough edges. Stack the pieces layer by layer, and even the cut edges cast pale shadows under soft light.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><a href="https://x.com/xiaoxiaodong01/status/2091500926721020375"><img src="./assets/examples/sample-04.jpg" alt="Stiff pink pleats anchor the dumbbell"></a><br><strong>Stiff pink pleats anchor the dumbbell</strong><br>In the one with the blue doll in a ballet skirt, the original photo's pink tulle is thin and sheer, so it looks a bit floaty under the black dumbbell held up above it. The bottom half folds that sheer fabric into a row of stiff, thick cardstock pleats. That heavier skirt balances the weight of the dumbbell, and the doll looks far more grounded.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-05.png" alt="Swap out the hands, still the same drink"><br><strong>Swap out the hands, still the same drink</strong><br>In the one with the cold drink, on the right half, the black sleeve and both hands are gone, and a street lamp, a white cat and a little chalkboard are added to the paper base. Yet the white cream on top of the glass, the spoon on the metal saucer and the small card with the wooden chair stay right where they were. Even with the whole setting turned into a miniature street scene, you still recognise that original drink straight away.</td>
+  </tr>
+</table>
+
+**Steal this trick:** “Handmade imperfections” captures that slight unevenness of cutting by hand, keeping the outlines from looking too neat. Let the paper fibres, slightly rough edges and layered thickness show as well. Pair those details with soft diffused lighting, and the finished piece feels like real paper-craft.
+
+Copy this line:
+
+> Handcrafted miniature paper-craft scene, main subject built from layered thick cardstock with visible paper fibres, slightly rough edges and tiny handmade imperfections, standing on a narrow floating paper base, soft diffused lighting with cast shadows, off-white background.
+
+**When to use it:** Iced drinks and desserts on a table, goofy little dolls, a close-up of a fresh manicure, or your cat or dog acting silly at home.
+
+**Formerly:** Paper Miniature Island<br>**Keywords:** Muted cut paper · Miniature world · Horizontal landscape line · Floating · Handmade
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 052 prompt.
 
-- **What it looks like:** The photo is condensed into one narrow horizontal landscape line that floats in the frame: the main subject, handmade from paper, card, soft clay and thin wood, is the largest piece, while a few trees, a stretch of road, some water, a lamp or a few tiny figures are smaller and lighter, layered front to back for depth. Paper fibres, folds, cut edges and small handmade flaws show clearly in soft, diffused light, close as a macro photograph. The background is soft white with wide whitespace, and the colours are muted: pale blue, mist blue and sky blue with ivory, cream, sage green and a hint of greyed pink. A short title in small, slightly handwritten lettering sits under the strip or curves gently along the base.
-- **Keywords:** Muted cut paper · Miniature world · Horizontal landscape line · Floating · Handmade
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 

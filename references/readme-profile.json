@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 052｜Paper Miniature Island: turns the photo into a small handcrafted world of paper, card, soft clay and thin wood that floats along one narrow horizontal landscape line — the main subject largest, with a few related trees, paths, water, lamps, vehicles, figures or birds kept smaller and quieter, layered for depth. Paper fibres, folds, cut edges and small handmade flaws catch soft, diffused macro-style light on a soft white background with wide whitespace, in muted pale blues and sky blue with ivory, cream, sage and a hint of greyed pink. A short title in small, slightly handwritten lettering sits under the strip or curves along it. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-052 or asks for a floating paper diorama, cut-paper miniature world or handmade landscape strip from a photo.",
+  "skill_description": "XXD Panel 052｜Shadowed Cardstock · Layered Paper-Craft · Shadowbox Frame: turns the photo into a small handcrafted world of paper, card, soft clay and thin wood that floats along one narrow horizontal landscape line — the main subject largest, with a few related trees, paths, water, lamps, vehicles, figures or birds kept smaller and quieter, layered for depth. Paper fibres, folds, cut edges and small handmade flaws catch soft, diffused macro-style light on a soft white background with wide whitespace, in muted pale blues and sky blue with ivory, cream, sage and a hint of greyed pink. A short title in small, slightly handwritten lettering sits under the strip or curves along it. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-052 or asks for a floating paper diorama, cut-paper miniature world or handmade landscape strip from a photo.",
   "short_description": "带影厚纸片·层叠纸雕·立体相框：把照片变成一条悬浮风景线上的手工纸艺微缩世界，素雅安静",
   "zh-CN": {
     "name": "带影厚纸片·层叠纸雕·立体相框",
@@ -35,7 +35,24 @@
     ]
   },
   "en": {
-    "name": "Paper Miniature Island",
+    "name": "Shadowed Cardstock · Layered Paper-Craft · Shadowbox Frame",
+    "old_name": "Paper Miniature Island",
+    "open": "A craft knife slices through thick cardstock with a soft scratch, cutting out shapes with slightly rough edges. Stack the pieces layer by layer, and even the cut edges cast pale shadows under soft light.",
+    "points": [
+      {
+        "title": "Stiff pink pleats anchor the dumbbell",
+        "text": "In the one with the blue doll in a ballet skirt, the original photo's pink tulle is thin and sheer, so it looks a bit floaty under the black dumbbell held up above it. The bottom half folds that sheer fabric into a row of stiff, thick cardstock pleats. That heavier skirt balances the weight of the dumbbell, and the doll looks far more grounded.",
+        "sample": "sample-04.jpg"
+      },
+      {
+        "title": "Swap out the hands, still the same drink",
+        "text": "In the one with the cold drink, on the right half, the black sleeve and both hands are gone, and a street lamp, a white cat and a little chalkboard are added to the paper base. Yet the white cream on top of the glass, the spoon on the metal saucer and the small card with the wooden chair stay right where they were. Even with the whole setting turned into a miniature street scene, you still recognise that original drink straight away.",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "“Handmade imperfections” captures that slight unevenness of cutting by hand, keeping the outlines from looking too neat. Let the paper fibres, slightly rough edges and layered thickness show as well. Pair those details with soft diffused lighting, and the finished piece feels like real paper-craft.",
+    "trick_prompt": "Handcrafted miniature paper-craft scene, main subject built from layered thick cardstock with visible paper fibres, slightly rough edges and tiny handmade imperfections, standing on a narrow floating paper base, soft diffused lighting with cast shadows, off-white background.",
+    "when": "Iced drinks and desserts on a table, goofy little dolls, a close-up of a fresh manicure, or your cat or dog acting silly at home.",
     "tagline": "Turns the world in your photo into a handmade paper miniature floating gently along one landscape line.",
     "look": "The photo is condensed into one narrow horizontal landscape line that floats in the frame: the main subject, handmade from paper, card, soft clay and thin wood, is the largest piece, while a few trees, a stretch of road, some water, a lamp or a few tiny figures are smaller and lighter, layered front to back for depth. Paper fibres, folds, cut edges and small handmade flaws show clearly in soft, diffused light, close as a macro photograph. The background is soft white with wide whitespace, and the colours are muted: pale blue, mist blue and sky blue with ivory, cream, sage green and a hint of greyed pink. A short title in small, slightly handwritten lettering sits under the strip or curves gently along the base.",
     "traits": ["Muted cut paper", "Miniature world", "Horizontal landscape line", "Floating", "Handmade"],
@@ -51,10 +68,27 @@
     ]
   },
   "ja": {
-    "name": "ペーパークラフトのミニ島",
-    "tagline": "写真の世界を手作りの紙のミニチュアにして、一本の風景の線の上にそっと浮かべます。",
+    "name": "影つきの厚紙・多層ペーパークラフト・立体フレーム",
+    "old_name": "ペーパークラフトのミニ島",
+    "open": "厚手のカードストックをカッターで切り出すと、わずかに毛羽立った輪郭ができます。何層も重ねて立ち上げると、柔らかな拡散光の下で切り口にも淡い影が落ちます。",
+    "points": [
+      {
+        "title": "ダンベルとつり合うピンクの硬いひだ",
+        "text": "バレエスカートをはいた青いぬいぐるみの1枚です。元の写真だとピンクのチュールが薄く透けているので、上の方で持ち上げた黒いダンベルに対して少し軽く浮いて見えます。下半分では、その薄手のチュールを厚手のカードストックでできた1列の硬いひだに仕立て直しました。裾に重みが生まれたことで、ダンベルの存在感とちょうどつり合い、ぬいぐるみ全体がぐっと安定して見えます。",
+        "sample": "sample-04.jpg"
+      },
+      {
+        "title": "両手を消しても、この1杯はそのまま",
+        "text": "冷たいドリンクを手にした1枚です。右側では黒い袖と両手が取り除かれ、紙の土台の上に街灯と白い猫、小さな黒板が加わっています。それでも、グラスの上の白いクリーム、金属の受け皿に置いたスプーン、木の椅子を描いた小さなカードは位置が変わらないので、周りがまるごとミニチュアの街角になっても、元の1杯だとひと目でわかります。",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "「手作りの不完全さ」が狙うのは、手作業ならではのわずかな不ぞろい感で、輪郭をきれいに切りそろえすぎないのがコツです。紙の繊維やわずかに粗い切り口、層の厚みまで見えるようにし、柔らかく自然な拡散光とセットで指定すると、本物のペーパークラフトらしい手触りが出てきます。",
+    "trick_prompt": "手作りのミニチュア多層ペーパークラフトのジオラマ。主な被写体は多層の厚手のカードストックを重ねて作り、紙の繊維、わずかに粗い切り口、小さな手作りの不完全さを見せる。細長く浮かぶ紙の土台の上に配置し、柔らかな拡散光と落ち影を加え、柔らかな白の背景。",
+    "when": "テーブルの冷たいドリンクやスイーツ、ひょうきんな小さなぬいぐるみ、仕上げたばかりのネイルのアップ、それにおうちでまぬけな顔をしている猫や犬。",
+    "tagline": "写真の世界を手作りペーパークラフトのミニチュアにして、細長い風景の帯の上にそっと浮かべます。",
     "look": "写真は、画面に浮かぶ細長い横一本の風景の線に凝縮されます。主役は紙、厚紙、樹脂粘土、薄い木片で手作りされていちばん大きく、そばの木々、道の一部、水、灯り、小さな人々はより小さく控えめで、前後に重なって奥行きをつくります。紙の繊維、折り目、切り口、小さな手作りのずれが、やわらかな拡散光の中ではっきり見え、マクロ写真のような近さがあります。背景は柔らかな白で余白は広く、色は落ち着いた淡いピンクがかった青、霧のような青、空色に、アイボリー、生成り、セージグリーン、少しのくすんだピンク。短いタイトルが小さく少し手書き風の文字で風景の線の下に入り、台座に沿って軽く曲がることもあります。",
-    "traits": ["素朴な切り紙", "ミニチュアの世界", "横長の風景線", "浮遊", "手作り"],
+    "traits": ["落ち着いたペーパークラフト", "ミニチュアの世界", "横長の風景の帯", "浮遊感", "手作り"],
     "good": [
       "奥行きがあり横に広がる場面：海辺に並ぶ小屋、川沿いの町、畑の風車",
       "主役とシンプルな環境の写真：道端の路面電車の停留所、湖畔のテント、丘の上の教会",
@@ -67,10 +101,27 @@
     ]
   },
   "ko": {
-    "name": "종이공예 미니어처 섬",
-    "tagline": "사진 속 세계를 손으로 만든 종이 미니어처로 바꿔 하나의 풍경선 위에 살며시 띄웁니다.",
+    "name": "그림자 진 종이 · 레이어드 페이퍼 아트 · 입체 액자",
+    "old_name": "종이공예 미니어처 섬",
+    "open": "커터칼이 두꺼운 카드지를 가르며 보풀이 살짝 인 윤곽을 사각사각 오려 내요. 한 겹씩 겹쳐 세우니 부드러운 빛 아래 자른 단면까지 옅은 그림자가 져요.",
+    "points": [
+      {
+        "title": "아령 무게를 잡아 주는 빳빳한 분홍 치마",
+        "text": "발레 치마를 입은 파란 인형이 나온 그림이에요. 원래 사진 속 분홍 망사는 얇고 비쳐서 위쪽에 든 검은 아령에 비해 조금 붕 떠 보였어요. 아래쪽 그림에서는 이 얇은 망사 대신 두껍고 빳빳한 카드지를 나란히 접어 주름으로 표현했어요. 치맛자락이 묵직해지니 아령과의 무게 균형이 딱 잡혀서 인형이 훨씬 안정감 있어 보여요.",
+        "sample": "sample-04.jpg"
+      },
+      {
+        "title": "두 손은 사라져도 그대로인 그 음료",
+        "text": "차가운 음료 잔을 든 사진과 나란히 놓인 그림이에요. 오른쪽 그림에서는 검은 소매와 두 손을 빼고 종이 베이스 위에 가로등, 하얀 고양이, 작은 칠판을 더했어요. 하지만 잔 위의 흰 크림, 금속 접시 위 숟가락, 나무 의자가 그려진 작은 카드는 자리를 옮기지 않았어요. 주변이 온통 미니어처 거리 풍경으로 바뀌었는데도 원래 그 음료인 걸 한눈에 알아볼 수 있어요.",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "'작은 수작업의 불완전함'은 손으로 만들다 생기는 미세한 어긋남을 뜻해요. 가장자리를 너무 반듯하게 자르지 말고 종이 섬유, 살짝 거친 절단 가장자리, 여러 겹으로 쌓인 두께감도 그대로 드러내 주세요. 프롬프트를 쓸 때 이런 디테일을 부드러운 확산광과 함께 적어 주면 그림에 진짜 종이 공예 같은 촉감이 살아나요.",
+    "trick_prompt": "손으로 만든 미니어처 레이어드 페이퍼 아트 장면, 여러 겹의 두꺼운 카드지를 겹쳐 쌓아 만든 주 피사체, 종이 섬유와 살짝 거친 절단 가장자리, 작은 수작업의 불완전함이 드러남, 공중에 떠 있는 길고 좁은 종이 베이스 위에 세움, 부드러운 확산광과 그림자, 밝은 오프화이트 배경.",
+    "when": "테이블 위 차가운 음료나 디저트, 익살스러운 작은 인형, 막 완성한 네일아트 클로즈업, 아니면 집에서 엉뚱한 짓을 하는 고양이나 강아지.",
+    "tagline": "사진 속 세계를 손으로 만든 페이퍼 아트 미니어처로 바꿔 길게 이어진 풍경 띠 위에 살며시 띄웁니다.",
     "look": "사진은 화면에 떠 있는 가늘고 긴 가로 풍경선 하나로 압축됩니다. 종이, 판지, 소프트 점토, 얇은 나무 조각으로 손수 만든 주인공이 가장 크고, 곁의 나무 몇 그루, 길 한 토막, 물, 등불, 작은 사람들은 더 작고 가볍게 앞뒤로 겹쳐 깊이를 만듭니다. 종이 섬유, 접힌 자국, 자른 단면, 작은 수작업 오차가 부드러운 확산광 아래 또렷이 보여 접사 사진 같은 친밀함이 있습니다. 배경은 부드러운 흰색에 여백이 넓고, 색은 차분한 연분홍빛 파랑, 안개빛 파랑, 하늘색에 아이보리, 크림색, 세이지 그린, 약간의 회분홍을 씁니다. 짧은 제목이 작고 살짝 손글씨 같은 글자로 풍경선 아래 놓이거나 받침을 따라 살짝 휘어집니다.",
-    "traits": ["차분한 종이 오리기", "미니어처 세계", "가로 풍경선", "떠 있음", "수작업"],
+    "traits": ["차분한 종이 오리기", "미니어처 세계", "가로로 이어진 풍경 띠", "공중에 떠 있는 느낌", "수작업"],
     "good": [
       "깊이가 있고 옆으로 펼쳐지는 장면: 바닷가에 늘어선 오두막, 강변 마을, 들판의 풍차",
       "주인공과 단순한 환경이 있는 사진: 길가의 전차 정류장, 호숫가 텐트, 언덕 위 교회",
@@ -83,10 +134,27 @@
     ]
   },
   "ar": {
-    "name": "جزيرة مصغّرة من فن الورق",
-    "tagline": "يحوّل العالم في صورتك إلى عالم ورقي مصغّر مصنوع يدوياً يطفو بهدوء على خط منظر واحد.",
+    "name": "ورق سميك بظلال · نحت ورقي بطبقات · إطار مجسّم",
+    "old_name": "جزيرة مصغّرة من فن الورق",
+    "open": "يمرّ المشرط على الورق المقوّى السميك، فيقصّ محيط الشكل بحواف خشنة قليلاً. تترتّب الطبقات واحدة فوق أخرى، وحتى حواف القص تترك ظلاً خفيفاً تحت الضوء الناعم.",
+    "points": [
+      {
+        "title": "طيات وردية صلبة توازن الدمبل",
+        "text": "في صورة الدمية الزرقاء ذات تنورة الباليه، يبدو التول الوردي في الأصل رقيقاً وشفافاً، كأنه يفتقر إلى الثقل أمام الدمبل الأسود المرفوع فوق التنورة. في النصف السفلي، يُطوى هذا التول إلى صفّ من الطيات الصلبة من الورق المقوّى السميك. يصبح طرف التنورة أثقل بهذا التحوّل، فيوازن وزن الدمبل وتبدو الدمية أكثر ثباتاً.",
+        "sample": "sample-04.jpg"
+      },
+      {
+        "title": "اختفت اليدان وبقي الكوب نفسه",
+        "text": "في صورة كوب المشروب البارد، أُزيل الكمّ الأسود واليدان في اليمين، وأُضيف إلى القاعدة الورقية مصباح شارع وقط أبيض وسبورة صغيرة. لكن الكريمة البيضاء أعلى الكوب والملعقة فوق الصحن المعدني والبطاقة الصغيرة التي تحمل رسم كرسي خشبي لم تتحرّك أيّ منها من مكانها. تحوّل كل ما حولها إلى مشهد شارع مصغّر، ومع ذلك يسهل التعرّف على المشروب الأصلي من النظرة الأولى.",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "«العيوب اليدوية الدقيقة» هي ما يمنع الحواف من أن تبدو مقصوصة بانتظام آلي. اترك أيضاً ألياف الورق وحواف القص الخشنة وسماكة الطبقات واضحة. اجمع هذه التفاصيل مع إضاءة ناعمة ومنتشرة في الموجّه، ليظهر ملمس النحت الورقي الحقيقي.",
+    "trick_prompt": "ديوراما نحت ورقي مصغّرة يدوية الصنع، الموضوع الرئيسي مجمّع من طبقات متراكبة من الورق المقوّى السميك، تظهر فيه ألياف الورق وحواف القص الخشنة والعيوب اليدوية الدقيقة، يقف فوق قاعدة ورقية طويلة وضيقة تبدو عائمة، إضاءة ناعمة ومنتشرة مع ظلال رقيقة، خلفية شبه بيضاء.",
+    "when": "مشروب بارد وحلوى على الطاولة، دمية صغيرة طريفة، لقطة قريبة لأظافر مزيّنة للتو، أو قط أو كلب صغير في البيت بحركات مضحكة.",
+    "tagline": "يحوّل العالم في صورتك إلى مجسّم ورقي مصغّر يدوي الصنع، يمتدّ على شريط واحد من المناظر يطفو بخفّة.",
     "look": "تُختصر الصورة في خط منظر أفقي ضيق واحد يطفو في الإطار: الموضوع الرئيسي، المصنوع يدوياً من الورق والكرتون والصلصال الطري والخشب الرقيق، هو أكبر القطع، بينما تأتي بضع أشجار وجزء من طريق وقليل من الماء ومصباح أو أشخاص صغار أصغر وأخف، متراكبة من الأمام إلى الخلف لتصنع العمق. تظهر ألياف الورق والطيّات والحواف المقصوصة والهفوات اليدوية الصغيرة بوضوح في ضوء ناعم منتشر، بقرب يشبه التصوير الماكرو. الخلفية بيضاء ناعمة مع فراغ واسع، والألوان هادئة: أزرق وردي فاتح وأزرق ضبابي وأزرق سماوي مع العاجي والكريمي والأخضر المريمي ولمسة من الوردي الرمادي. يستقر عنوان قصير بحروف صغيرة تشبه خط اليد تحت الشريط أو ينحني برفق على امتداد القاعدة.",
-    "traits": ["ورق مقصوص هادئ", "عالم مصغّر", "خط منظر أفقي", "طفو", "صنع يدوي"],
+    "traits": ["ورق مقصوص بألوان هادئة", "عالم مصغّر", "شريط أفقي من المناظر", "عائم", "صنع يدوي"],
     "good": [
       "مشاهد تمتد أفقياً ولها عمق: صف أكواخ على البحر، بلدة على نهر، طاحونة هواء في الحقول",
       "موضوع مع محيط بسيط: موقف ترام على الطريق، خيمة قرب بحيرة، كنيسة صغيرة على تلة",
